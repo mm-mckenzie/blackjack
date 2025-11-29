@@ -7,6 +7,9 @@
 This contains everything you need to run your app locally.
 
 View your app in AI Studio: https://ai.studio/apps/drive/1rn4pJA8-_rRSO8LP3l3dRwIu3dOpcmrE
+ 
+ ## Live Demo
+ [Play Robo-Dealer Blackjack](https://mm-mckenzie.github.io/blackjack/)
 
 ## Run Locally
 
