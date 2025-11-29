@@ -1,0 +1,5 @@
+{
+  "name": "Robo-Dealer Blackjack",
+  "description": "A 2-player local multiplayer Blackjack game featuring a witty AI robot dealer powered by Gemini.",
+  "requestFramePermissions": []
+}
